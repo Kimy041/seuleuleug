@@ -1,0 +1,27 @@
+.wrapper{
+    margin : 8px;
+    padding : 8px;
+    display: flex;
+    border : 1px solid #eeeeee;
+    border-radius : 16px;
+    background-color: whitesmoke;
+}
+.logoimg{
+    width :50px; height :50px;
+    border-radius : 25px;
+}
+.contentContainer{
+    margin-left : 8px;
+    display: flex;
+   flex-direction : column;
+   justify-content : center;
+}
+.nameText{
+    color: dimgray;
+    font-size : 16px;
+    font-weight : bold;
+}
+.commentText{
+    color : black;
+    font-size : 15px;
+}
